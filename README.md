@@ -241,6 +241,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | [Crunchbase Company API](https://github.com/johnisanerd/Apify-Crunchbase-Company-API) | ![Stars](https://img.shields.io/github/stars/johnisanerd/Apify-Crunchbase-Company-API?style=flat-square) | Crunchbase company profiles as JSON, by organization URL, company name or website domain: industries, employee-count band, HQ location, total funding, number of funding rounds, investor count and names, acquisitions, IPO status and Crunchbase rank. Python and MCP examples for an Apify Actor billed per company. |
 | [Siebly](https://siebly.io/) | – | MIT-licensed JavaScript and TypeScript SDKs for crypto exchange REST and WebSocket APIs: Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX and Hyperliquid. Typed market data, account streams and order placement for Node.js, with a [docs portal](https://sieblyio.github.io/docs/). Over 4.8 million npm downloads. |
 | [Adanos Market Sentiment API](https://adanos.org/) | - | Commercial market sentiment API with a free plan. Source-specific stock sentiment from Reddit, X, financial news and Polymarket, with trending and compare data. |
+| [AssetFeed](https://assetfeed.com/mcp) | – | Remote MCP server: market data for crypto, stocks, ETFs, forex and commodities, plus what finance and crypto sources say about assets. OAuth or API key. |
 
 
 ---
