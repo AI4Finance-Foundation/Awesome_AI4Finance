@@ -242,6 +242,8 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | [Siebly](https://siebly.io/) | – | MIT-licensed JavaScript and TypeScript SDKs for crypto exchange REST and WebSocket APIs: Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX and Hyperliquid. Typed market data, account streams and order placement for Node.js, with a [docs portal](https://sieblyio.github.io/docs/). Over 4.8 million npm downloads. |
 | [Adanos Market Sentiment API](https://adanos.org/) | - | Commercial market sentiment API with a free plan. Source-specific stock sentiment from Reddit, X, financial news and Polymarket, with trending and compare data. |
 | [AssetFeed](https://assetfeed.com/mcp) | – | Remote MCP server: market data for crypto, stocks, ETFs, forex and commodities, plus what finance and crypto sources say about assets. OAuth or API key. |
+| [CoinPaprika](https://docs.coinpaprika.com/) | - | Crypto market data API for 12,000+ coins and 350+ exchanges: prices, tickers, markets and OHLCV history, with Python, Go and JavaScript SDKs and a hosted MCP server. Free tier and paid plans. |
+| [DexPaprika](https://docs.dexpaprika.com/introduction) | - | On-chain DEX data API across 35 chains: pools, swaps, token prices and OHLCV, plus SSE price streams and a hosted MCP server. Free tier and paid plans. |
 
 
 ---
