@@ -301,6 +301,7 @@ Core quantitative finance libraries for derivatives pricing, risk management, an
 | [QuantLib](https://github.com/lballabio/QuantLib) | 7.2k ![Stars](https://img.shields.io/github/stars/lballabio/QuantLib?style=flat-square) | The canonical open-source C++ library for quantitative finance: derivatives pricing, fixed income, and risk management. |
 | [RustQuant](https://github.com/avhz/RustQuant) | 1.8k ![Stars](https://img.shields.io/github/stars/avhz/RustQuant?style=flat-square) | Rust library for quantitative finance covering stochastic processes, options pricing, bonds, and Monte Carlo methods. |
 | [irc409a-opm-backsolve-dlom-cli](https://github.com/hanzili/irc409a-opm-backsolve-dlom-cli) | ![Stars](https://img.shields.io/github/stars/hanzili/irc409a-opm-backsolve-dlom-cli?style=flat-square) | Zero-dependency Node.js CLI for IRC 409A & Form 709 equity valuation: AICPA OPM Backsolve Black-Scholes breakpoint waterfall (<$0.0001 convergence, 100% V0 conservation), Finnerty/Chaffe/Longstaff put-option DLOM, multiplicative `1-(1-DLOC)(1-DLOM)`, GPC multiples, PWERM, and 5×5 sensitivity grids (MIT, 47 tests). |
+| [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker) | ![Stars](https://img.shields.io/github/stars/pacocartones/market-data-sanity-checker?style=flat-square) | TypeScript CLI, SDK and GitHub Action that validates OHLCV, dividend, split and fundamentals data and explains each anomaly before it reaches a backtest or a model. |
 
 ---
 
