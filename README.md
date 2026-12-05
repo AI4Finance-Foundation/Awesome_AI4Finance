@@ -245,6 +245,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | [Adanos Market Sentiment API](https://adanos.org/) | - | Commercial market sentiment API with a free plan. Source-specific stock sentiment from Reddit, X, financial news and Polymarket, with trending and compare data. |
 | [AssetFeed](https://assetfeed.com/mcp) | – | Remote MCP server: market data for crypto, stocks, ETFs, forex and commodities, plus what finance and crypto sources say about assets. OAuth or API key. |
 | [Yahoo Finance Turbo](https://apiwren.com/yahoo-finance-api) | – | Commercial Yahoo Finance data API on RapidAPI with a free plan of 20 requests a month: real-time quotes, OHLCV history, fundamentals, options chains, holders, SEC filings, screeners, earnings calendars and news. |
+| [Global Cost of Living & Tech/Finance Pay (2026)](https://github.com/Tivrin/global-cost-of-living-and-tech-pay-2026) | ![Stars](https://img.shields.io/github/stars/Tivrin/global-cost-of-living-and-tech-pay-2026?style=flat-square) | MIT-licensed CSV and JSON open dataset plus Python CLI comparing 2026 employer-stated Finance (IB/FP&A/CA) and Software Engineering pay bands, statutory effective tax rates, central 1BHK rent, PPP index, and monthly USD savings across 16 global hubs, alongside a zero-auth stated-pay [MCP server](https://github.com/Tivrin/tivrin-mcp-server) (`https://tivrin.com/mcp/public`) and OpenAPI 3.1 API (`https://tivrin.com/openapi.json`). |
 
 
 ---
