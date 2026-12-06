@@ -246,6 +246,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | [AssetFeed](https://assetfeed.com/mcp) | – | Remote MCP server: market data for crypto, stocks, ETFs, forex and commodities, plus what finance and crypto sources say about assets. OAuth or API key. |
 | [Yahoo Finance Turbo](https://apiwren.com/yahoo-finance-api) | – | Commercial Yahoo Finance data API on RapidAPI with a free plan of 20 requests a month: real-time quotes, OHLCV history, fundamentals, options chains, holders, SEC filings, screeners, earnings calendars and news. |
 | [AllRatesToday](https://allratestoday.com) | – | Exchange rate API: real-time and historical rates for 160+ currencies, plus official rates from 141 central banks and 68 tax and customs authorities (ECB, Federal Reserve H.10, Bank of England, RBI, HMRC and others). Free tier with API key. |
+| [FlashAlpha](https://flashalpha.com/) | – | Options analytics API and hosted MCP server for US equities, ETFs and CME futures: dealer gamma, delta, vanna and charm exposure by strike, gamma flip and call/put walls, 0DTE analytics, volatility surfaces and minute-level historical replay. MIT-licensed SDKs for Python, JavaScript, .NET, Java and Go. Free plan: 5 requests/day, delayed data. |
 
 
 ---
