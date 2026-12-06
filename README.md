@@ -245,6 +245,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | [Adanos Market Sentiment API](https://adanos.org/) | - | Commercial market sentiment API with a free plan. Source-specific stock sentiment from Reddit, X, financial news and Polymarket, with trending and compare data. |
 | [AssetFeed](https://assetfeed.com/mcp) | – | Remote MCP server: market data for crypto, stocks, ETFs, forex and commodities, plus what finance and crypto sources say about assets. OAuth or API key. |
 | [Yahoo Finance Turbo](https://apiwren.com/yahoo-finance-api) | – | Commercial Yahoo Finance data API on RapidAPI with a free plan of 20 requests a month: real-time quotes, OHLCV history, fundamentals, options chains, holders, SEC filings, screeners, earnings calendars and news. |
+| [AllRatesToday](https://allratestoday.com) | – | Exchange rate API: real-time and historical rates for 160+ currencies, plus official rates from 141 central banks and 68 tax and customs authorities (ECB, Federal Reserve H.10, Bank of England, RBI, HMRC and others). Free tier with API key. |
 
 
 ---
