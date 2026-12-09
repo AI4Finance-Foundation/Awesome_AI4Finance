@@ -323,6 +323,7 @@ End-to-end platforms for algorithmic trading with broker integration.
 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 19.7k ![Stars](https://img.shields.io/github/stars/QuantConnect/Lean?style=flat-square) | Algorithmic trading engine. Multi-asset support with cloud integration for backtesting and live trading. |
 | [StockSharp](https://github.com/StockSharp/StockSharp) | 10.0k ![Stars](https://img.shields.io/github/stars/StockSharp/StockSharp?style=flat-square) | Algorithmic trading for stocks, forex, crypto, and options. GUI and API-based development. |
 | [FinRL-X](https://github.com/AI4Finance-Foundation/FinRL-Trading) | 3.2k ![Stars](https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Trading?style=flat-square) | AI-native modular infrastructure for quantitative trading. Unifies data processing, strategy construction, backtesting, and broker execution with RL/LLM support. [Paper](https://arxiv.org/abs/2603.21330) |
+| [Nyria](https://nyria.io) | – | Hosted service that turns TradingView, Discord and Telegram alerts, or AI agent calls over MCP, into orders in your own broker account. Free paper trading; live trading is a paid plan. |
 
 ---
 
