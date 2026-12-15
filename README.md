@@ -262,6 +262,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | [Proofile Business Due Diligence](https://proofile.ai/diligence) | – | AI-assisted public-records alternative data and counterparty due diligence platform auditing corporate registries, dissolved LLCs, civil litigation, and liens with free Risk Grade previews. |
 | [CoinPaprika](https://docs.coinpaprika.com/) | - | Crypto market data API for 12,000+ coins and 350+ exchanges: prices, tickers, markets and OHLCV history, with Python, Go and JavaScript SDKs and a hosted MCP server. Free tier and paid plans. |
 | [DexPaprika](https://docs.dexpaprika.com/introduction) | - | On-chain DEX data API across 30+ chains: pools, swaps, token prices and OHLCV, plus SSE price streams and a hosted MCP server. Free tier and paid plans. |
+| [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) | ![Stars](https://img.shields.io/github/stars/ij8055563-wq/Autocat-mec?style=flat-square) | MIT-licensed read-only Solana token data MCP server: price, market cap, liquidity, holders, mint and freeze authority, RugCheck risk score with open flags, and 50 decoded Solana errors. No wallet, API key or sign-up; stdio server for Claude Desktop, Cursor and Windsurf. |
 
 
 ---
