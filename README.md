@@ -270,6 +270,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) | ![Stars](https://img.shields.io/github/stars/ij8055563-wq/Autocat-mec?style=flat-square) | MIT-licensed read-only Solana token data MCP server: price, market cap, liquidity, holders, mint and freeze authority, RugCheck risk score with open flags, and 50 decoded Solana errors. No wallet, API key or sign-up; stdio server for Claude Desktop, Cursor and Windsurf. |
 | [Signal Brief](https://github.com/ChengTang1205/signal-brief) | ![Stars](https://img.shields.io/github/stars/ChengTang1205/signal-brief?style=flat-square) | MIT-licensed RSS aggregator and read-only MCP server for cross-language financial news search, entity timelines and market snapshots. |
 | [Crypto Exchange Fees](https://github.com/BestBerlin/crypto-exchange-fees) | ![Stars](https://img.shields.io/github/stars/BestBerlin/crypto-exchange-fees?style=flat-square) | Read-only MCP server for dated spot and perpetual fee schedules across 15 crypto venues. Estimates fees on simulated trades and flags missing rates. |
+| [Chief Index Open CEO Panel](https://github.com/amosWeiskopf/chiefindex-open-panel) | ![Stars](https://img.shields.io/github/stars/amosWeiskopf/chiefindex-open-panel?style=flat-square) | Open CC BY 4.0 SEC EDGAR dataset of 37,784 public-company CEO tenures across 45,722 issuers (2003 to 2026) with CIK/LEI crosswalks, GAAP ROIC, and audited Say-vs-Do claims ([chiefindex.com/research](https://chiefindex.com/research)). |
 
 
 ---
