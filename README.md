@@ -358,6 +358,7 @@ Tools for visualizing market data, trading activity, and agent performance.
 | [mplfinance](https://github.com/matplotlib/mplfinance) | 4.4k ![Stars](https://img.shields.io/github/stars/matplotlib/mplfinance?style=flat-square) | Financial data visualization using Matplotlib. Candlestick charts, OHLC, Renko, and more. |
 | [TradingGym](https://github.com/Yvictor/TradingGym) | 1.9k ![Stars](https://img.shields.io/github/stars/Yvictor/TradingGym?style=flat-square) | Toolkit for training and backtesting RL algorithms with real-time rendering. |
 | [Kandle](https://github.com/Kernel-Hunter/kandle) | ![Stars](https://img.shields.io/github/stars/Kernel-Hunter/kandle?style=flat-square) | Browser charting app for crypto, stocks and forex with 36 indicators, scripts with strategy backtests, alerts and bar replay. Its MCP server (26 tools) lets AI agents read candles and indicator values, draw on the chart, run scripts and take screenshots. No account; crypto data needs no API key. |
+| [Dashboard Graph](https://github.com/jeffliu05042/research-chart-lab) | ![Stars](https://img.shields.io/github/stars/jeffliu05042/research-chart-lab?style=flat-square) | A free local Python MCP server turns pasted monthly data into a dual-axis SVG showing levels and year-over-year changes. Includes a simulated steel inventory workbook and a separate browser exercise on spot–futures basis. |
 
 ---
 
