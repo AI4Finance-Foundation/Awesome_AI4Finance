@@ -431,4 +431,5 @@ This project is licensed under the [MIT License](LICENSE).
 
 **Feedback**: If you have any ideas or want content added to this list, feel free to [open an issue](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/issues) or [submit a PR](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/pulls).
 - [BDE Score™](https://github.com/hbhqq9/bde-score) - AI-Powered Multi-Market Stock Analysis — transparent multi-factor scoring for 73 stocks across US, HK, and A-share markets. EU AI Act Art.50 compliant.
+- [price-action-arena](https://github.com/AlphaMao1/price-action-arena/blob/main/README.en.md) - Bar-by-bar Price Action intuition drill across 520 tricky, look-alike CN & US setups (1:1 breakouts vs. traps) with magnetic level drawing and a zero-leakage AI duel.
 
