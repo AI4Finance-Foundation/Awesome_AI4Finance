@@ -82,6 +82,7 @@ Autonomous AI agents that can analyze markets, make trading decisions, and gener
 
 | Project | Stars | Description |
 |---------|-------|-------------|
+| [Moon Catcher Wire](https://www.mooncatcherwire.com/agents/) | – | Free, read-only remote MCP server for crypto news: top stories ranked by AI market-impact score, search, topics, AI market digest and Bitcoin signals. No API key required. |
 | [DDScore](https://www.ddscore.ai/) | – | Hosted AI-assisted first-pass due diligence for private companies. Cross-checks company documents against public sources and reports evidence-linked findings and follow-up questions. |
 | [iPulse AI](https://ipulseai.com/) | – | Open Agentic Investment Research Platform with independent AI advisor reports, asset forecasts and ranked market discovery; evidence, risks and assumptions are inspectable. Hosted research software, with no trade execution. |
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | 82.4k ![Stars](https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=flat-square) | Multi-agent LLM financial trading framework. Specialized agents (fundamentals, sentiment, technical) debate and reach consensus on trades. |
