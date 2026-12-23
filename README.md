@@ -194,6 +194,7 @@ Frameworks for algorithmic trading, strategy backtesting, and automated trading 
 | [Funcat](https://github.com/cedricporter/funcat) | 1.0k ![Stars](https://img.shields.io/github/stars/cedricporter/funcat?style=flat-square) | Ports Tongdaxin/Tonghuashun financial formula syntax to Python for technical analysis (e.g., `MA(C,5)`). |
 | [QuantJourney Backtester](https://github.com/QuantJourneyOrg/quantjourney-bt) | ![Stars](https://img.shields.io/github/stars/QuantJourneyOrg/quantjourney-bt?style=flat-square) | Open-source Python backtesting engine with vectorized portfolio research, order simulation and walk-forward validation. |
 | [Fera Terra](https://github.com/FeraTerra/polymarket-paper-trading) | ![Stars](https://img.shields.io/github/stars/FeraTerra/polymarket-paper-trading?style=flat-square) | Queue-accurate local C++23 Price-Time FIFO order-book simulator (`pip install feraterra`) for Polymarket conditional CLOBs (`py-clob-client`) and Hyperliquid perpetuals (`hyperliquid-python-sdk`), quantifying queue-ahead non-fills, cancel-latency snipes, and 1s/5s markout toxicity against a parallel Naive tracker. |
+| [Sidechair](https://sidechair.trading/pine?ref=dir-ai4finance) | – | Hosted browser editor that checks and backtests Pine Script v6 on live charts. Free with no account to start. |
 
 ---
 
