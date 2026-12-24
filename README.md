@@ -278,6 +278,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 
 ---
 | [FranchisorMap US Franchise FDD & SBA Dataset](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset) | ![Stars](https://img.shields.io/github/stars/amosWeiskopf/us-franchise-fdd-sba-dataset?style=flat-square) | CC BY 4.0 open dataset & read-only Remote MCP (`franchisormap.com/mcp`) covering 1,989 US franchise systems (4,361 state FDDs), 35,217 SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain filings (Zenodo DOI `10.5281/zenodo.25311210`). |
+| [Dexploit MCP](https://github.com/DexploitV1/Dexploit-MCP) | ![Stars](https://img.shields.io/github/stars/DexploitV1/Dexploit-MCP?style=flat-square) | MCP server for Solana DEX data from the Dexploit API: per-pool OHLCV candles, swap records, token data and pump.fun lifecycle events. MIT; API key required, free tier with limits. |
 
 ## Technical Analysis
 
