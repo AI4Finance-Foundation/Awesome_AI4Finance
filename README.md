@@ -289,6 +289,7 @@ Libraries for computing technical indicators and performing quantitative analysi
 | [ta](https://github.com/bukosabino/ta) | 5.1k ![Stars](https://img.shields.io/github/stars/bukosabino/ta?style=flat-square) | Technical analysis library using Pandas and NumPy. Includes 40+ indicators out of the box. |
 | [Clairvoyant](https://github.com/anfederico/Clairvoyant) | 2.4k ![Stars](https://img.shields.io/github/stars/anfederico/Clairvoyant?style=flat-square) | Identify and monitor social/historical cues for short-term stock movement. |
 | [Funcat](https://github.com/cedricporter/funcat) | 1.0k ![Stars](https://img.shields.io/github/stars/cedricporter/funcat?style=flat-square) | Tongdaxin/Tonghuashun financial formula syntax ported to Python (e.g., `MA(C,5)`, `CROSS(MA5, MA10)`). |
+| [US Stock RS VCP Radar](https://github.com/farapril/-us-stock-rs-vcp-radar-) | 0 ![Stars](https://img.shields.io/github/stars/farapril/-us-stock-rs-vcp-radar-?style=flat-square) | Open-source Python screener for Mark Minervini's 8-point Trend Template, relative strength ranking, and a QQQ/SPY 200-SMA market regime filter, with a live daily RS & VCP radar at https://rs-vcp-radar.apps.grok.bot. |
 
 ---
 
