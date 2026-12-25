@@ -194,6 +194,7 @@ Frameworks for algorithmic trading, strategy backtesting, and automated trading 
 | [Funcat](https://github.com/cedricporter/funcat) | 1.0k ![Stars](https://img.shields.io/github/stars/cedricporter/funcat?style=flat-square) | Ports Tongdaxin/Tonghuashun financial formula syntax to Python for technical analysis (e.g., `MA(C,5)`). |
 | [QuantJourney Backtester](https://github.com/QuantJourneyOrg/quantjourney-bt) | ![Stars](https://img.shields.io/github/stars/QuantJourneyOrg/quantjourney-bt?style=flat-square) | Open-source Python backtesting engine with vectorized portfolio research, order simulation and walk-forward validation. |
 | [Fera Terra](https://github.com/FeraTerra/polymarket-paper-trading) | ![Stars](https://img.shields.io/github/stars/FeraTerra/polymarket-paper-trading?style=flat-square) | Queue-accurate local C++23 Price-Time FIFO order-book simulator (`pip install feraterra`) for Polymarket conditional CLOBs (`py-clob-client`) and Hyperliquid perpetuals (`hyperliquid-python-sdk`), quantifying queue-ahead non-fills, cancel-latency snipes, and 1s/5s markout toxicity against a parallel Naive tracker. |
+| [Technical Analysis vs a Coin Flip](https://github.com/FibAlgo/technical-analysis-vs-coin-flip) | ![Stars](https://img.shields.io/github/stars/FibAlgo/technical-analysis-vs-coin-flip?style=flat-square) | Counts how often RSI, MACD, candlestick patterns and a small KNN model got the direction right on exchange rates since 1974, next to coin-flip markets. Tests your own rule the same way. |
 
 ---
 
