@@ -50,7 +50,6 @@ The [AI4Finance Foundation](https://github.com/AI4Finance-Foundation) provides a
 | [RLSolver](https://github.com/AI4Finance-Foundation/RLSolver) | 167 ![Stars](https://img.shields.io/github/stars/AI4Finance-Foundation/RLSolver?style=flat-square) | RL-based solver for combinatorial optimization problems in finance. |
 
 ---
-- [Helium MCP](https://github.com/connerlambden/helium-mcp) — Real-time news with 37-dimension bias scoring, ML options pricing, and live market data. [Interactive demo](https://connerlambden.github.io/helium-news-explorer/) · [REST API](https://heliumtrades.com/mcp-page/)
 
 ## LLMs for Finance
 
@@ -74,7 +73,6 @@ Large Language Models are transforming finance through automated analysis, repor
 ---
 
 ## AI Agents for Finance
-| [Pineify](https://pineify.app/) | – | AI-assisted trading workflow with Pine Script, MQL5, and cTrader coding agents, financial research tools, market screening, strategy optimization, and backtest analysis. |
 
 Autonomous AI agents that can analyze markets, make trading decisions, and generate financial reports.
 
@@ -120,9 +118,10 @@ Autonomous AI agents that can analyze markets, make trading decisions, and gener
 | [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) | – | Hosted MCP server for token swap and cross-chain bridge quotes. Agents can inspect tool inputs and permissions before preparing a transaction for the wallet owner to sign. |
 | [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research) | – | Free read-only remote MCP server that gives AI agents 0-100 scores, comparisons, screens and earnings for 20,000+ US stocks; every figure carries its data-provider date. Hosted, no trade execution. |
 | [DexTrading MCP](https://dextrading.com/mcp) | – | Free read-only remote MCP server (no key) for on-chain copy-trading research on Solana, BNB Chain, Base and Robinhood Chain: traders worth copying ranked by profit that holds up after unsold coins, wallet report cards with red flags and a verdict, comparisons, copy squads of proven wallets that buy only when several agree, and what smart money is buying now. Hosted, closed-source, no trade execution. |
+| [Pineify](https://pineify.app/) | – | AI-assisted trading workflow with Pine Script, MQL5, and cTrader coding agents, financial research tools, market screening, strategy optimization, and backtest analysis. |
+| [Algorier](https://algorier.com) | – | Natural-language ("vibe trading") agent that turns a described trading idea into a generated, backtested and forward-tested algorithm and deploys it to the user's own broker account across forex, crypto, metals, indices, CFDs and equities; strategies can also be sold on its marketplace with the logic kept private from buyers. |
 
 ---
-| [Algorier](https://algorier.com) | – | Natural-language ("vibe trading") agent that turns a described trading idea into a generated, backtested and forward-tested algorithm and deploys it to the user's own broker account across forex, crypto, metals, indices, CFDs and equities; strategies can also be sold on its marketplace with the logic kept private from buyers. |
 
 ## Deep Reinforcement Learning
 
@@ -275,10 +274,11 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | [Chief Index Open CEO Panel](https://github.com/amosWeiskopf/chiefindex-open-panel) | ![Stars](https://img.shields.io/github/stars/amosWeiskopf/chiefindex-open-panel?style=flat-square) | Open CC BY 4.0 SEC EDGAR dataset of 37,784 public-company CEO tenures across 45,722 issuers (2003 to 2026) with CIK/LEI crosswalks, GAAP ROIC, and audited Say-vs-Do claims ([chiefindex.com/research](https://chiefindex.com/research)). |
 | [MoatMap Open Data](https://github.com/gavintan777/moatmap-data) | ![Stars](https://img.shields.io/github/stars/gavintan777/moatmap-data?style=flat-square) | CC BY 4.0 CSV files: monthly out-of-sample decile returns for a Quality, Value and Momentum stock score (since July 2026, losing months included), monthly top-25 stock lists by country, and the list of covered companies across 38 markets. |
 | [Nano (XNO) Node RPC](https://docs.nano.org/commands/rpc-protocol/) | ![Stars](https://img.shields.io/github/stars/nanocurrency/nano-node?style=flat-square) | JSON-RPC of the open-source (BSD-3-Clause) Nano node for the XNO ledger: account balances, transaction history, block details and supply. The public endpoint `https://node.somenano.com/proxy` answers without an API key; run your own node for production use. |
-
+| [FranchisorMap US Franchise FDD & SBA Dataset](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset) | ![Stars](https://img.shields.io/github/stars/amosWeiskopf/us-franchise-fdd-sba-dataset?style=flat-square) | CC BY 4.0 open dataset & read-only Remote MCP (`franchisormap.com/mcp`) covering 1,989 US franchise systems (4,361 state FDDs), 35,217 SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain filings (Zenodo DOI `10.5281/zenodo.25311210`). |
+| [Helium MCP](https://github.com/connerlambden/helium-mcp) | ![Stars](https://img.shields.io/github/stars/connerlambden/helium-mcp?style=flat-square) | Real-time news with 37-dimension bias scoring, ML options pricing, and live market data. [Interactive demo](https://connerlambden.github.io/helium-news-explorer/) · [REST API](https://heliumtrades.com/mcp-page/) |
+| [BDE Score™](https://github.com/hbhqq9/bde-score) | ![Stars](https://img.shields.io/github/stars/hbhqq9/bde-score?style=flat-square) | AI-powered multi-market stock analysis — multi-factor scoring for 73 stocks across US, HK, and A-share markets. EU AI Act Art.50 compliant. |
 
 ---
-| [FranchisorMap US Franchise FDD & SBA Dataset](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset) | ![Stars](https://img.shields.io/github/stars/amosWeiskopf/us-franchise-fdd-sba-dataset?style=flat-square) | CC BY 4.0 open dataset & read-only Remote MCP (`franchisormap.com/mcp`) covering 1,989 US franchise systems (4,361 state FDDs), 35,217 SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain filings (Zenodo DOI `10.5281/zenodo.25311210`). |
 
 ## Technical Analysis
 
@@ -295,8 +295,6 @@ Libraries for computing technical indicators and performing quantitative analysi
 
 ## Portfolio Management & Risk
 
-- [My AI Investment OS](https://ordinarymantrying.com/tools/ai-invest-os.html) - Free 5-question diagnostic that identifies your investing school (Index/Value/Growth/Trend), delivers an 8-AI committee verdict, and generates a personalized Prompt Library. Includes 6 companion tools: DCA Simulator, Recovery Navigator, Dividend Engine, Kelly Master, Pyramid Builder, Portfolio Clarity. No login required.
-
 Tools for portfolio optimization, risk analysis, asset allocation, and performance analytics.
 
 | Project | Stars | Description |
@@ -308,6 +306,7 @@ Tools for portfolio optimization, risk analysis, asset allocation, and performan
 | [ffn](https://github.com/pmorissette/ffn) | 2.6k ![Stars](https://img.shields.io/github/stars/pmorissette/ffn?style=flat-square) | Financial functions library for Python: performance measurement, data transformations, and portfolio analytics. |
 | [Empyrical](https://github.com/quantopian/empyrical) | 1.5k ![Stars](https://img.shields.io/github/stars/quantopian/empyrical?style=flat-square) | Common financial risk and performance metrics (Sharpe, Sortino, max drawdown). Used by Zipline and Pyfolio. |
 | [OLPS](https://github.com/OLPS/OLPS) | 357 ![Stars](https://img.shields.io/github/stars/OLPS/OLPS?style=flat-square) | Toolbox for On-Line Portfolio Selection strategies. |
+| [My AI Investment OS](https://ordinarymantrying.com/tools/ai-invest-os.html) | – | Free 5-question diagnostic that identifies your investing school (Index/Value/Growth/Trend), delivers an 8-AI committee verdict, and generates a personalized Prompt Library. Includes 6 companion tools: DCA Simulator, Recovery Navigator, Dividend Engine, Kelly Master, Pyramid Builder, Portfolio Clarity. No login required. |
 
 ---
 
@@ -414,16 +413,17 @@ Key academic papers on AI in finance.
 
 ## Contributing
 
-Contributions are welcome! If you have suggestions for new projects or improvements:
+Contributions are welcome! Before opening a pull request, please read our full [Contributing Guidelines](CONTRIBUTING.md).
 
-1. Fork this repository.
-2. Add your project in the appropriate section, following the existing format.
-3. Submit a pull request with a brief description of the addition.
+**Quick Criteria** (entries must fit one of the tracks below):
+- **Open-Source Tools / Agents / MCP**: OSI-approved license with runnable source code, **≥ 50 GitHub Stars**, **≥ 30 days** old, and actively maintained (updated within 6 months).
+- **Papers / Benchmarks / Open Datasets**: Peer-reviewed papers (or substantive arXiv preprints with code) and openly licensed core financial research datasets/benchmarks (no star minimum; must not be a trial funnel or lead-gen wrapper for a paid API).
+- **Hosted / Closed-Source Services**: Accepted only selectively for widely recognized industry infrastructure or substantial permanent free public resources.
 
-**Selection criteria**: Projects should be actively maintained, well-documented, and provide genuine value to the AI for finance community. We particularly welcome:
-- Open-source tools with demonstrated community adoption
-- Research projects with accompanying papers
-- Frameworks that solve real problems in quantitative finance
+**Submission Rules**:
+1. One project per PR, added at the **bottom** of the appropriate table (no line-jumping above flagship projects).
+2. Follow the exact Markdown table format with a neutral, concise description (≤ 220 chars) and clean canonical links (no `?ref=` or `utm_*` tracking parameters).
+3. Disclose if you are the author/maintainer — self-submissions that meet the criteria are welcome!
 
 ---
 
@@ -434,5 +434,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 **Feedback**: If you have any ideas or want content added to this list, feel free to [open an issue](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/issues) or [submit a PR](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/pulls).
-- [BDE Score™](https://github.com/hbhqq9/bde-score) - AI-Powered Multi-Market Stock Analysis — transparent multi-factor scoring for 73 stocks across US, HK, and A-share markets. EU AI Act Art.50 compliant.
 
