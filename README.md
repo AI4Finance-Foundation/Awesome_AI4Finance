@@ -245,7 +245,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | **[FranchisorMap US Franchise FDD & SBA Dataset](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset)** | [![Stars](https://img.shields.io/github/stars/amosWeiskopf/us-franchise-fdd-sba-dataset?style=flat-square&color=f59e0b&labelColor=1f2937)](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset) ![Active](https://img.shields.io/github/last-commit/amosWeiskopf/us-franchise-fdd-sba-dataset?style=flat-square&color=10b981&labelColor=1f2937&label=active) | CC BY 4.0 open dataset & read-only Remote MCP (`franchisormap.com/mcp`) covering 1,989 US franchise systems (4,361 state FDDs), 35,217 SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain filings (Zenodo DOI `10.5281/zenodo.25311210`). |
 
 <details open>
-<summary><strong>🤖 MCP Servers & Hosted APIs (36 entries — click to collapse/expand)</strong></summary>
+<summary><strong>🤖 MCP Servers & Hosted APIs (37 entries — click to collapse/expand)</strong></summary>
 
 | Project | Metrics & Rankings | Description |
 |---------|--------------------|-------------|
@@ -285,6 +285,7 @@ Tools and APIs for accessing financial market data — stocks, crypto, forex, an
 | **[Signal Brief](https://github.com/ChengTang1205/signal-brief)** | [![Stars](https://img.shields.io/github/stars/ChengTang1205/signal-brief?style=flat-square&color=f59e0b&labelColor=1f2937)](https://github.com/ChengTang1205/signal-brief) ![Active](https://img.shields.io/github/last-commit/ChengTang1205/signal-brief?style=flat-square&color=10b981&labelColor=1f2937&label=active) | MIT-licensed RSS aggregator and read-only MCP server for cross-language financial news search, entity timelines and market snapshots. |
 | **[Crypto Exchange Fees](https://github.com/BestBerlin/crypto-exchange-fees)** | [![Stars](https://img.shields.io/github/stars/BestBerlin/crypto-exchange-fees?style=flat-square&color=f59e0b&labelColor=1f2937)](https://github.com/BestBerlin/crypto-exchange-fees) ![Active](https://img.shields.io/github/last-commit/BestBerlin/crypto-exchange-fees?style=flat-square&color=10b981&labelColor=1f2937&label=active) | Read-only MCP server for dated spot and perpetual fee schedules across 15 crypto venues. Estimates fees on simulated trades and flags missing rates. |
 | **[Helium MCP](https://github.com/connerlambden/helium-mcp)** | [![Stars](https://img.shields.io/github/stars/connerlambden/helium-mcp?style=flat-square&color=f59e0b&labelColor=1f2937)](https://github.com/connerlambden/helium-mcp) ![Active](https://img.shields.io/github/last-commit/connerlambden/helium-mcp?style=flat-square&color=10b981&labelColor=1f2937&label=active) | Real-time news with 37-dimension bias scoring, ML options pricing, and live market data. [Interactive demo](https://connerlambden.github.io/helium-news-explorer/) · [REST API](https://heliumtrades.com/mcp-page/) |
+| **[Analogues](https://analogues.com/ai-connector/)** | ![Hosted](https://img.shields.io/badge/Hosted-Service-64748b?style=flat-square&labelColor=1f2937) | Free, keyless read-only remote MCP server for delayed end-of-day US market regime, dealer gamma, max pain, and IV snapshots across 158 US stocks and ETFs (incl. SPX). Research only; no trade execution. |
 
 </details>
 
